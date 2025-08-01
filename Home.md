@@ -10,6 +10,8 @@
 <h3>;   -    end the program<h3>
 <h3>;>   -   moves to the column above<h3>
 <h3>;<   -   moves to the column below<h3>
+<h3>?    -   compares the number in the current cell with the two-digit number after the command<h3>
+
 
 NOT COMPLETED
 </html>
